@@ -1,0 +1,190 @@
+.subscribe-card {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff; /* Use a clean white or a light cream #FFF8E1 */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  border: 1px solid #D4AF37; /* A subtle gold border */
+}
+
+.subscribe-heading {
+  color: #D4AF37; /* Primary gold color */
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333333; /* Dark text for contrast */
+  font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+  font-size: 16px;
+  background-color: #fff;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #D4AF37; /* Gold focus highlight */
+  box-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #D4AF37; /* Golden button background */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.submit-btn:hover {
+  background-color: #c09b3a; /* Slightly darker gold on hover */
+}
+
+/* Styles for messages */
+.message {
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.success {
+  background-color: #e8f5e9; /* Light green */
+  color: #388e3c; /* Dark green text */
+  border: 1px solid #388e3c;
+}
+
+.error {
+  background-color: #ffebee; /* Light red */
+  color: #d32f2f; /* Dark red text */
+  border: 1px solid #d32f2f;
+}
+
+body, #root, .app-container { 
+    background-color: #FFF8E1; /* Very light cream/off-white */
+    background-image: linear-gradient(to bottom right, #FFF8E1, #FAEBD7); /* Subtle gradient */
+    min-height: 100vh; /* Ensure the background covers the whole page */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subscribe-card {
+  max-width: 450px;
+  /* margin is handled by body flexbox styles now */
+  padding: 30px;
+  background-color: #ffffff; 
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2); /* A golden-tinted shadow */
+  font-family: Arial, sans-serif;
+  border: 1px solid #D4AF37; 
+  /* Added some perspective/lift to the card */
+  transform: translateY(0); 
+  transition: transform 0.3s ease;
+}
+
+.subscribe-card:hover {
+    /* Optional hover effect */
+    transform: translateY(-2px);
+}
+
+.subscribe-heading {
+  color: #D4AF37; 
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left; /* Ensure alignment is explicitly left for the group container */
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333333; 
+  font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; 
+  font-size: 16px;
+  background-color: #fff;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #D4AF37; 
+  box-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #D4AF37; 
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.submit-btn:hover {
+  background-color: #c09b3a; 
+}
+
+/* Styles for messages */
+.message {
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.success {
+  background-color: #e8f5e9; 
+  color: #388e3c; 
+  border: 1px solid #388e3c;
+}
+
+.error {
+  background-color: #ffebee; 
+  color: #d32f2f; 
+  border: 1px solid #d32f2f;
+}

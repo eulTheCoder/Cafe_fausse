@@ -1,0 +1,88 @@
+/* --- Color Palette --- */
+:root {
+  --primary-gold: #D4AF37; 
+  --dark-navy: #0A192F;    
+  --background-cream: #FFFDE7; 
+  --text-color: #333333;   
+}
+
+.admin-dashboard-container {
+  /*max-width: 1000px;*/
+  margin: 40px auto; /* Increased margin for better spacing */
+  background-color: white; /* Clean background for the card/container */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-dashboard-container h1 {
+  color: var(--dark-navy);
+  border-bottom: 2px solid var(--primary-gold); /* Golden underline */
+  padding-bottom: 15px;
+  margin-bottom: 0; /* Remove default margin to sit under tabs */
+}
+
+/* --- Horizontal Tabs Navigation Controls --- */
+.tabs-container {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+.tab-button {
+  padding: 15px 25px;
+  cursor: pointer;
+  background-color: transparent; /* Default state */
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: var(--text-color);
+  transition: color 0.3s ease, background-color 0.3s ease, border-bottom 0.3s ease;
+  font-weight: 500;
+  border-bottom: 3px solid transparent; /* Placeholder for active state */
+}
+
+.tab-button:hover {
+  color: var(--dark-navy);
+  background-color: var(--background-cream); /* Cream background on hover */
+}
+
+/* Active Tab Styling (When Selected) */
+.tab-button.active {
+  color: var(--dark-navy);
+  background-color: var(--background-cream);
+  border-bottom-color: var(--primary-gold); /* The golden highlight */
+  font-weight: bold;
+}
+
+
+/* --- Content Area --- */
+.tab-content-area {
+  padding: 30px 0 0 0; /* Space above content */
+  /* Styles within this area depend on the components you render via renderTabContent() */
+}
+
+
+.logout-button {
+    /* Color Scheme: Use a subtle, professional color, often red for "exit" actions */
+    background-color: var(--error-color, #dc3545); /* Red color for attention */
+    color: white;
+    
+    /* Spacing and appearance */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    
+    /* Transitions for interactivity */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.logout-button:hover {
+    background-color: #8e6267; /* Slightly darker red on hover */
+    transform: translateY(-1px); /* Subtle lift effect */
+}

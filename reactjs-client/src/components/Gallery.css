@@ -1,0 +1,170 @@
+:root {
+  --primary-gold: #D4AF37;
+  --dark-navy: #0A192F;
+  --background-cream: #FFFDE7;
+  --text-color: #333333;
+}
+
+@keyframes continuousWiggle {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-1deg); } /* Tilt slightly left */
+  75% { transform: rotate(1deg); }  /* Tilt slightly right */
+  100% { transform: rotate(0deg); }
+}
+
+/* --- Typography and Titles --- */
+.section-title h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--dark-navy);
+  margin-top: 60px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid var(--primary-gold); /* Gold underline */
+  padding-bottom: 5px;
+  display: inline-block;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  
+}
+
+.section-subtitle h2 {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+/* --- Gallery Section (Images side-by-side) --- */
+.gallery-container, .awards-container, .feedback-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* Space between items */
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.gallery-item {
+  width: 30%; /* Stays roughly 30% width */
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+
+.gallery-item:hover {
+    transform: scale(2.05); /* Zoom effect on hover */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2); /* Enhance the shadow */
+}
+
+.gallery-image {
+  width: 100%;
+  height: 250px; /* Consistent height for gallery photos */
+  object-fit: cover; /* Ensures images cover the space nicely */
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover .gallery-image {
+    transform: scale(2.1); /* Zoom in the image on hover */
+}
+
+/* --- Awards Section (Vertical alignment, fixed width) --- */
+.award-item {
+  width: 150px; /* Fixed width as requested */
+  text-align: center;
+  transition: transform 0.3s ease;
+  
+}
+
+.award-item:hover {
+    transform: scale(2.1); /* Hover effect for awards */
+}
+
+.award-image {
+  width: 100%;
+  height: auto;
+  border-radius: 50%; /* Make award images circular */
+  border: 3px solid var(--primary-gold); /* Gold border for prestige */
+  margin-bottom: 10px;
+}
+
+.award-caption {
+  font-size: 0.8rem;
+  color: var(--dark-navy);
+  font-weight: bold;
+  padding: 0 5px;
+}
+
+/* --- Customer Feedback Section --- */
+.feedback-card {
+  flex: 1; /* Makes cards grow equally */
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  border-left: 5px solid var(--primary-gold); /* Gold left border accent */
+  font-style: italic;
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Add transition */
+}
+
+.feedback-card:hover {
+  transform: scale(1.5); /* Slightly enlarge the card */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15); /* More pronounced shadow */
+}
+
+.feedback-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.feedback-card {
+  flex: 1; 
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  border-left: 5px solid var(--primary-gold); 
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column; /* Stack user info and feedback text vertically */
+}
+
+/* Container for the image, name, and country */
+.user-info {
+  display: flex; /* Aligns picture and text horizontally */
+  align-items: center; /* Vertically centers items */
+  margin-bottom: 15px; /* Space between user info and feedback text */
+}
+
+.profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; /* Makes the image circular */
+  margin-right: 15px; /* Space between picture and text */
+  object-fit: cover;
+  border: 2px solid var(--primary-gold); /* A nice golden border */
+}
+
+.user-name {
+  font-weight: bold;
+  color: var(--dark-navy);
+  margin: 0; /* Remove default paragraph margins */
+}
+
+.user-country {
+  font-size: 0.8rem;
+  color: #757575;
+  margin: 0;
+}
+
+.feedback-content p {
+    margin: 0;
+    font-style: italic;
+    line-height: 1.4;
+}

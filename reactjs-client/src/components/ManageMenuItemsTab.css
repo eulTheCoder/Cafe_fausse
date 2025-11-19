@@ -1,0 +1,191 @@
+.Admin-container {
+  padding: 20px;
+  /*max-width: 1000px;*/
+  margin: 0 auto;
+}
+
+h1 {
+  color: #333;
+}
+
+/* Add Button Styling */
+.admin-controls {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: flex-end; /* Aligns the button to the right */
+}
+
+.add-button {
+  background-color: #28a745; /* Green */
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.add-button:hover {
+  background-color: #218838;
+}
+
+/* Table Styling */
+.food-table {
+  width: 100%;
+  border-collapse: collapse; /* Makes borders continuous */
+  margin-top: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+.food-table th, .food-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  border: 1px solid #ddd;
+  
+}
+
+.food-table th {
+  background-color: #007bff; /* Blue header */
+  color: white;
+  font-weight: 600;
+}
+
+.food-table tbody tr:nth-of-type(even) {
+  background-color: #f3f3f3; /* Zebra striping */
+}
+
+.food-table tbody tr:hover {
+  background-color: #e2e2e2;
+}
+
+/* Input fields in edit mode */
+.edit-input {
+  width: 90%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Button Styling for Actions Column */
+.edit-button, .delete-button, .save-button, .cancel-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+.edit-button {
+  background-color: #ffc107; /* Yellow/Orange */
+  color: black;
+}
+
+.delete-button {
+  background-color: #dc3545; /* Red */
+  color: white;
+}
+
+.save-button {
+    background-color: #28a745; /* Green */
+    color: white;
+}
+
+.cancel-button {
+    background-color: #6c757d; /* Grey */
+    color: white;
+}
+
+.edit-button:hover { background-color: #e0a800; }
+.delete-button:hover { background-color: #c82333; }
+.save-button:hover { background-color: #218838; }
+.cancel-button:hover { background-color: #5a6268; }
+
+.add-form-container {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.add-form-container h2 {
+  margin-top: 0;
+  color: #007bff;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+
+
+.add-form-container input:focus {
+    border-color: #007bff; /* Highlight border on focus */
+    outline: none; /* Remove default outline */
+}
+
+/* Reusing existing button styles for save/cancel actions */
+.add-form-container .save-button,
+.add-form-container .cancel-button {
+  margin-top: 10px;
+  /* Reuses styles defined earlier in Admin.css */
+}
+
+/* Ensure all input types within the form have a consistent appearance and height */
+.add-form-container input[type="text"],
+.add-form-container input[type="number"] {
+  /* These styles ensure vertical alignment and consistency */
+  height: 40px; /* Explicit height ensures consistency regardless of input type */
+  padding: 10px;
+  /* Reapplying existing styles just to be safe */
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; 
+  font-size: 16px;
+  flex: 1;
+}
+
+.form-row-pair {
+  display: flex; /* Use Flexbox for layout */
+  gap: 15px;     /* Adds space between the two inputs in this row */
+  width: 100%;
+  margin-bottom: 15px; /* Keeps consistent spacing with other rows */
+}
+
+.add-form-container input {
+    /* Keep generic styles here */
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-bottom: 15px; /* Removed from here and added to .form-row-pair for consistency */
+}
+
+.action-buttons-wrapper {
+  display: flex;       /* Use Flexbox for alignment */
+  gap: 10px;           /* Adds a consistent gap of 10px between buttons */
+  justify-content: center; /* Centers the buttons within the cell (optional) */
+  width: 100%;         /* Ensures the wrapper spans the cell width */
+}
+
+.action-buttons-wrapper button {
+  flex: 1;              /* Allows each button to grow equally to fill the space */
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  box-sizing: border-box; /* Ensures padding/border doesn't mess with width calculations */
+  /* Optional: Set a min-width if text labels are highly variable in size */
+  min-width: 70px;
+}
+
+/* Target the 4th column (Recipe column) in the table header */
+.food-table th:nth-child(4) {
+    width: 30%; /* Set width to occupy 30% of the table space */
+    min-width: 150px; /* Ensure it has a minimum width */
+}
+

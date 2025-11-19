@@ -1,0 +1,220 @@
+:root {
+  --primary-gold: #D4AF37; 
+  --dark-navy: #0A192F;    
+  --background-cream: #FFFDE7; 
+  --text-color: #333333;   
+}
+
+.home-page-container {
+  font-family: 'Georgia', serif;
+  color: var(--text-color);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+  height: 80vh; /* Takes up most of the screen height */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55); /* Dark overlay for text readability */
+  padding: 40px 80px;
+  border-radius: 10px;
+  color: white;
+}
+
+.hero-title {
+  font-size: 5rem;
+  color: var(--primary-gold); /* Golden title */
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+/* Call to Action Button */
+.cta-button {
+  background-color: var(--primary-gold);
+  color: var(--dark-navy);
+  padding: 15px 40px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+}
+
+.cta-button:hover {
+  background-color: #c0a133;
+  transform: translateY(-2px);
+}
+
+/* --- Story Section --- */
+.story-section {
+  display: flex;
+  align-items: center;
+  padding: 80px 40px;
+  background-color: var(--background-cream);
+  gap: 40px;
+}
+
+.story-content {
+  flex: 1;
+}
+
+.story-content h2 {
+  color: var(--dark-navy);
+  font-size: 2.2rem;
+  border-bottom: 1px solid var(--primary-gold);
+  padding-bottom: 10px;
+}
+
+.story-image-wrapper {
+  flex: 1;
+  position: relative; /* This is crucial: sets the positioning context for children */
+  display: inline-block; /* Helps wrap the container around the image dimensions */
+  /* Optional: Add a max-width to control image size */
+  max-width: 600px; 
+  width: 100%;
+}
+
+.story-image {
+  width: 100%; /* Ensures image fits the wrapper */
+  height: auto;
+  display: block; /* Removes default bottom margin of images */
+  border-radius: 8px; /* Optional: adds nice rounded corners */
+}
+
+.image-caption {
+  position: absolute; 
+  bottom: 10px;      /* Lifted slightly from the bottom edge */
+  left: 0;           
+  right: 0;          
+  
+  /* Styling for the text */
+  /* We remove background-color/border to make it look floating */
+  color: white;       /* White text, generally good contrast */
+  padding: 5px 15px;  /* Minimal padding */
+  text-align: center; 
+  font-size: 1.2rem; /* Slightly larger for visibility */
+  font-weight: bold;
+  
+  /* Adds a subtle shadow around the text for contrast on varying backgrounds */
+  text-shadow: 
+    -1px -1px 0 #000,  
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+
+.story-image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.learn-more-link {
+    color: var(--primary-gold);
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px solid var(--primary-gold);
+    padding-bottom: 2px;
+    transition: color 0.3s ease;
+}
+
+.learn-more-link:hover {
+    color: var(--dark-navy);
+}
+
+
+/* --- Dish Highlight Section --- */
+.dish-highlight-section {
+    padding: 100px 40px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    background-attachment: fixed; /* Parallax effect */
+}
+
+.dish-highlight-overlay {
+    background: rgba(10, 25, 47, 0.7); /* Dark navy overlay */
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.dish-highlight-overlay h2 {
+    color: var(--primary-gold);
+    font-size: 2rem;
+}
+
+.secondary-button {
+    background-color: var(--dark-navy);
+    color: white;
+    box-shadow: none;
+}
+
+.secondary-button:hover {
+    background-color: #1a3a69;
+    color: var(--primary-gold);
+}
+
+
+/* --- Contact Info Section --- */
+.contact-info-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 80px 40px;
+    background-color: white;
+    gap: 20px;
+}
+
+.contact-card {
+    flex: 1;
+    border-left: 3px solid var(--primary-gold);
+    padding-left: 20px;
+}
+
+.contact-card h3 {
+    color: var(--dark-navy);
+    font-size: 1.5rem;
+}
+
+.contact-card a {
+    color: var(--primary-gold);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: var(--dark-navy);
+}
+
+.contact-reserve-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--dark-navy);
+    border: 2px solid var(--primary-gold);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.contact-reserve-link:hover {
+    background-color: var(--primary-gold);
+}

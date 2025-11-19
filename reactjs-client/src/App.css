@@ -1,0 +1,163 @@
+/* --- Global Styles & Color Palette --- */
+:root {
+  --primary-gold: #D4AF37; /* The luxurious standard gold */
+  --dark-navy: #0A192F;    /* Deep Blue/Black for contrast and elegance */
+  --text-color: #333333;   /* Main content text color */
+  --background-cream: #FFFDE7; /* Soft, warm background color */
+  --header-text-color: var(--dark-navy); /* Ensure readability on gold background */
+}
+
+body {
+  margin: 0; /* Ensures no default browser margin pushes content in */
+  padding: 0;
+  font-family: 'Georgia', serif; 
+  background-color: var(--background-cream);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensures the container fills the entire screen height */
+}
+
+/* --- Horizontal Header and Navigation Styling --- */
+.site-header {
+  background-color: var(--primary-gold); 
+  color: var(--header-text-color); 
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0 40px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  height: 80px; 
+  position: fixed; 
+  top: 0;          
+  left: 0;         
+  width: 100%;     /* Ensures it spans the full width of the screen */
+  box-sizing: border-box; /* Ensures padding/border are included in the width calculation */
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: var(--dark-navy); 
+  font-weight: bold;
+  animation: fadeIn 0.8s ease-out;
+}
+
+#navbar {
+    background-color: transparent; 
+    flex-grow: 1; 
+    margin: 0 50px; 
+    height: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+#navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex; 
+  justify-content: center; 
+  width: 100%;
+  max-width: 900px; 
+}
+
+.navitem a {
+  display: flex;
+  align-items: center;
+  padding: 0 18px; 
+  color: var(--header-text-color); 
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+  height: 80px; 
+}
+
+.nav-icon {
+  margin-right: 8px;
+  color: var(--header-text-color); 
+}
+
+.nav-text {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px; 
+}
+
+/* Active NavLink Style (Golden Black Highlight) */
+.navitem a.active, .navitem a:hover {
+  background-color: var(--dark-navy) !important; 
+  color: white !important; 
+  border-bottom: 3px solid white !important; 
+  transform: translateY(-1px); 
+}
+
+.navitem a.active .nav-icon, .navitem a:hover .nav-icon  {
+    color: white !important; 
+}
+
+/* --- Keyframe Animation for Logo --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* --- Main Content Area --- */
+.main-content {
+  flex-grow: 1; 
+  padding: 40px;
+  /*max-width: 1200px;*/
+  margin: 0 auto; 
+  margin-top: 120px; /* Provides space for the fixed header */
+  width: 100%; /* Ensures main content plays nice with footer width */
+  box-sizing: border-box;
+}
+
+/* --- Footer Styling (Already 100% width) --- */
+.footer {
+  background-color: var(--dark-navy);
+  color: white;
+  padding: 40px;
+  width: 100%; /* Stays at 100% width */
+  box-sizing: border-box; /* Includes the padding in the 100% width calculation */
+  margin-top: auto; /* Pushes footer to bottom if content is short */
+  /* Remove potential margins that might appear */
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-content p, .footer-content h3 {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #ccc; 
+}
+
+.footer-content h3 {
+  color: var(--primary-gold); 
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  /* ADD THESE TWO LINES to align content with main-content max-width */
+  max-width: 1200px; 
+  margin: 0 auto;
+}

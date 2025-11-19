@@ -1,0 +1,50 @@
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label-text {
+  /* Add styling for your label text here */
+  color: #b20e0e;
+}
+
+/* Hide the default browser checkbox */
+.toggle-switch-checkbox {
+  display: none;
+}
+
+/* The slider/track (the visual switch) */
+.toggle-switch-slider {
+  position: relative;
+  cursor: pointer;
+  display: block;
+  width: 60px;
+  height: 34px;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: background-color 0.4s;
+}
+
+/* Change background color when checked */
+.toggle-switch-checkbox:checked + .toggle-switch-slider {
+  background-color: #2196F3; /* Blue when "on" */
+}
+
+/* The "thumb" (the moving part) */
+.toggle-switch-slider:before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  bottom: 4px;
+  width: 26px;
+  height: 26px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.4s;
+}
+
+/* Move the thumb when checked */
+.toggle-switch-checkbox:checked + .toggle-switch-slider:before {
+  transform: translateX(26px); /* Moves it to the right */
+}

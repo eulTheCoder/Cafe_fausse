@@ -1,0 +1,74 @@
+.about-us-container {
+  padding: 20px;
+  /*max-width: 800px;*/
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.about-us-header {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-us-heading {
+  color: #a52a2a; /* Brownish color for warmth */
+}
+
+.about-us-section {
+  margin-bottom: 30px;
+}
+
+.about-us-subheading {
+  color: #a52a2a;
+  border-left: 4px solid #a52a2a;
+  padding-left: 10px;
+}
+
+.about-us-paragraph {
+  margin-bottom: 15px;
+}
+
+.about-us-main-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.about-us-founder-profiles {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about-us-profile-card {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.about-us-profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.about-us-profile-name {
+  margin: 10px 0;
+  color: #555;
+}
+
+.about-us-profile-bio {
+  font-size: 0.9rem;
+  color: #666;
+}

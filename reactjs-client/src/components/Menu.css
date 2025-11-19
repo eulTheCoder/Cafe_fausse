@@ -1,0 +1,112 @@
+/* --- Menu.css --- */
+
+/* 1. Center the main menu container on the screen */
+.menu-container {
+    max-width: 1200px; /* Limits the menu width on large screens */
+    margin: 0 auto;    /* Centers the container horizontally on the page */
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    /* This assumes the body/App container handles overall vertical positioning */
+}
+
+.main-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* 2. Categories relative left-aligned (happens by default with block elements) */
+.menu-category-section {
+    margin-bottom: 40px;
+    /* Categories will naturally align to the left side of the centered menu-container */
+}
+
+.menu-category-title {
+    font-size: 1.5rem;
+    color: #D4AF37; /* Golden theme color */
+    border-left: 5px solid #D4AF37;
+    padding-left: 10px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* 3. Horizontal scrolling container for the cards */
+.menu-items-horizontal-scroll {
+    display: flex;         /* Lays out cards in a row */
+    overflow-x: auto;      /* Enables horizontal scrolling when content overflows */
+    overflow-y: hidden;    /* Hides vertical scroll bar */
+    gap: 20px;             /* Space between the cards */
+    padding-bottom: 15px;  /* Adds space for the scrollbar so it doesn't overlap cards */
+    
+    /* Optional: Hide default scrollbar thumb for a cleaner look on webkit browsers */
+    /* Comment this out if you want to see the standard scrollbar */
+    /*
+    &::-webkit-scrollbar {
+        height: 8px;
+    }
+    &::-webkit-scrollbar-thumb {
+        background-color: #ccc;
+        border-radius: 4px;
+    }
+    */
+}
+
+.menu-item-card {
+    flex: 0 0 250px; /* Crucial: Prevents cards from growing (0) or shrinking (0), sets fixed width (250px) */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.menu-item-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item-image-wrapper {
+    height: 150px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.menu-item-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures images cover the area nicely without stretching */
+}
+
+.placeholder-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    background-color: #f0f0f0;
+    color: #888;
+}
+
+.menu-item-info {
+    padding: 15px;
+}
+
+.menu-item-name {
+    font-weight: bold;
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.menu-item-description {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0 0 10px 0;
+}
+
+.menu-item-price {
+    font-weight: bold;
+    color: #D4AF37; /* Golden price color */
+    margin: 0;
+    text-align: right;
+}
